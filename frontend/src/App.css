@@ -1,0 +1,60 @@
+#root {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+.heading {
+    margin-bottom: 2rem;
+}
+
+.heading h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.heading p {
+    font-size: 1.1rem;
+    color: #888;
+}
+
+.team-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.25rem;
+    justify-items: center;
+}
+
+.team-card {
+    background-color: #1a1a2e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 1.25rem 1rem;
+    width: 100%;
+    text-align: left;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.team-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(100, 108, 255, 0.3);
+}
+
+.team-card h2 {
+    font-size: 1rem;
+    margin: 0 0 0.5rem 0;
+    color: #e0e0e0;
+}
+
+.team-card .mascot {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+    color: #a78bfa;
+}
+
+.team-card .location {
+    margin: 0.25rem 0;
+    font-size: 0.85rem;
+    color: #6ee7b7;
+}
